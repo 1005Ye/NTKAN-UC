@@ -1,0 +1,40 @@
+{
+  "Passed": true,
+  "UnchangedComputationModules": [
+    "capacity_training.py",
+    "data.py",
+    "development_data.py",
+    "evaluation.py",
+    "local_model.py",
+    "models.py",
+    "objective.py",
+    "power_labels.py",
+    "power_supervision.py",
+    "reachability.py",
+    "repair.py",
+    "shortlist.py",
+    "structured_model.py",
+    "uc_physics.py"
+  ],
+  "RunnerASTApprovedChangesOnly": true,
+  "FrozenInferenceReplay": [
+    {
+      "System": "118",
+      "Day": 353,
+      "ProbabilityMaxAbsDiff": 0.0,
+      "RawExactlyEqual": true,
+      "V2ExactlyEqual": true
+    },
+    {
+      "System": "2383",
+      "Day": 341,
+      "ProbabilityMaxAbsDiff": 0.0,
+      "RawExactlyEqual": true,
+      "V2ExactlyEqual": true
+    }
+  ],
+  "PythonCompilation": true,
+  "FullNewTrainingRun": false,
+  "NewMATLABSolves": false,
+  "OriginalDataAndModelsUnmodified": true
+}

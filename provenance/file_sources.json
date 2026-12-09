@@ -1,0 +1,446 @@
+[
+  {
+    "File": "src/runner.py",
+    "SourceSHA256": "7ce25fb35be8e24d028a24bd22e295166ef684d12f5d73d18b234419ccf18a29",
+    "ReleaseSHA256": "e074c59f89e03b5f890274b76025f6e1681f1f88b4c308e92b4751a592d48b55",
+    "Change": "Portable paths and teacher metadata identity checks only"
+  },
+  {
+    "File": "src/data.py",
+    "SourceSHA256": "d0f75ab570bbdd1fd490d4895a00f21d92b00f91648febf41ec0b7fbd780119b",
+    "ReleaseSHA256": "d0f75ab570bbdd1fd490d4895a00f21d92b00f91648febf41ec0b7fbd780119b",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/development_data.py",
+    "SourceSHA256": "f60adee943604ec959f28ba8f42bd569f6dfc4e09fa85b1c3a9702ad7382a936",
+    "ReleaseSHA256": "f60adee943604ec959f28ba8f42bd569f6dfc4e09fa85b1c3a9702ad7382a936",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/models.py",
+    "SourceSHA256": "50060668f4ae33162a483940780164f8f0762017746c3fe937818d23cf303109",
+    "ReleaseSHA256": "50060668f4ae33162a483940780164f8f0762017746c3fe937818d23cf303109",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/local_model.py",
+    "SourceSHA256": "de6fc096ca463880dc95117d6fcbf4a9cd52b69e01fc7ce33cc1627c19b6b193",
+    "ReleaseSHA256": "de6fc096ca463880dc95117d6fcbf4a9cd52b69e01fc7ce33cc1627c19b6b193",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/structured_model.py",
+    "SourceSHA256": "9a40bc33010dca9d6f0a50e4ffa30ddb5f9e0bc0882cd28fe2301b7ca3943828",
+    "ReleaseSHA256": "9a40bc33010dca9d6f0a50e4ffa30ddb5f9e0bc0882cd28fe2301b7ca3943828",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/uc_physics.py",
+    "SourceSHA256": "3f5b388ee4d1ae069cc3f1daeae652c099595bf8460dae3ae87ac045e4eb6a9d",
+    "ReleaseSHA256": "3f5b388ee4d1ae069cc3f1daeae652c099595bf8460dae3ae87ac045e4eb6a9d",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/repair.py",
+    "SourceSHA256": "f7a650a295c833d4264a4e788dc55f8c4526458e7fc4003469ce6cfe7cf44bd0",
+    "ReleaseSHA256": "f7a650a295c833d4264a4e788dc55f8c4526458e7fc4003469ce6cfe7cf44bd0",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/reachability.py",
+    "SourceSHA256": "e4e5ca17321c34dc9ab12c7253a54fffd03fe3dd919cdd51d3b440788a9979b9",
+    "ReleaseSHA256": "e4e5ca17321c34dc9ab12c7253a54fffd03fe3dd919cdd51d3b440788a9979b9",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/evaluation.py",
+    "SourceSHA256": "510def9e9c45ec2d85b7694fc5baa96a81863b5c9e70523b5f643905ac552cfa",
+    "ReleaseSHA256": "510def9e9c45ec2d85b7694fc5baa96a81863b5c9e70523b5f643905ac552cfa",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/objective.py",
+    "SourceSHA256": "14e5856a3b08454b05cd829272b5921da4ed2bce44fce68c82c573f6f38fd0b5",
+    "ReleaseSHA256": "14e5856a3b08454b05cd829272b5921da4ed2bce44fce68c82c573f6f38fd0b5",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/shortlist.py",
+    "SourceSHA256": "bc616c6030272e67f6347e3ed045f349eeb68a1678c1e717f3da38753ee647fb",
+    "ReleaseSHA256": "bc616c6030272e67f6347e3ed045f349eeb68a1678c1e717f3da38753ee647fb",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/capacity_training.py",
+    "SourceSHA256": "f05f4180252960666c1b701aa63e15e83fba2d9362fd1ab479de3a366d14aef4",
+    "ReleaseSHA256": "f05f4180252960666c1b701aa63e15e83fba2d9362fd1ab479de3a366d14aef4",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/power_labels.py",
+    "SourceSHA256": "e5d554b25b35f80a645848a4a1c2602c015a512b92974cba1cfced6eccd75718",
+    "ReleaseSHA256": "e5d554b25b35f80a645848a4a1c2602c015a512b92974cba1cfced6eccd75718",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "src/power_supervision.py",
+    "SourceSHA256": "7dfc797817bce850ddd759933084f283bc88cc62e4fd2d324791c1f3c3da3a0a",
+    "ReleaseSHA256": "7dfc797817bce850ddd759933084f283bc88cc62e4fd2d324791c1f3c3da3a0a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/advance_initial_state.m",
+    "SourceSHA256": "bfafe9a5245550350a2c09be7027d2550faeadc2e7029c617935d059569e24fd",
+    "ReleaseSHA256": "bfafe9a5245550350a2c09be7027d2550faeadc2e7029c617935d059569e24fd",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/audit_uc_solution.m",
+    "SourceSHA256": "1993d52350e3eb500783ff0ce19e2630c99bc34512194f5d69ddc4f1e56bf7a1",
+    "ReleaseSHA256": "1993d52350e3eb500783ff0ce19e2630c99bc34512194f5d69ddc4f1e56bf7a1",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/bootstrap_initial_state.m",
+    "SourceSHA256": "d80ad825760edeca6bcdd4e33a1a2fb88b68a3dbc8cb8f8053971f864118dc8d",
+    "ReleaseSHA256": "d80ad825760edeca6bcdd4e33a1a2fb88b68a3dbc8cb8f8053971f864118dc8d",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/export_network_data.m",
+    "SourceSHA256": "50d1c7249586f83a739e7fad4cbcae33083859ab24f91e2675efc44d3713a9fa",
+    "ReleaseSHA256": "50d1c7249586f83a739e7fad4cbcae33083859ab24f91e2675efc44d3713a9fa",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/generate_uc_labels.m",
+    "SourceSHA256": "42adce606abd2f17bf809b8fe5fe32da05599e9a211e81d2d58d7882128dbd95",
+    "ReleaseSHA256": "42adce606abd2f17bf809b8fe5fe32da05599e9a211e81d2d58d7882128dbd95",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/initial_conditions_table.m",
+    "SourceSHA256": "f1ff142e694618b6f6b4ccb166e7dfdc359ef214121c43b0b78c3e6b621b6507",
+    "ReleaseSHA256": "f1ff142e694618b6f6b4ccb166e7dfdc359ef214121c43b0b78c3e6b621b6507",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/load_uc_case.m",
+    "SourceSHA256": "daf2025bebfd70130c29b14cbf90d4035fbaed81fdec3d9c4e07981ac5297467",
+    "ReleaseSHA256": "daf2025bebfd70130c29b14cbf90d4035fbaed81fdec3d9c4e07981ac5297467",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/read_initial_conditions.m",
+    "SourceSHA256": "4ff4c185cb1aa1c37197cdb223377d340e0b16f50a577a1354e0c81a8bec8cf3",
+    "ReleaseSHA256": "4ff4c185cb1aa1c37197cdb223377d340e0b16f50a577a1354e0c81a8bec8cf3",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/solve_uc_day.m",
+    "SourceSHA256": "1d0a9a833ad29e51ba9f522abba1fd8b7be6fcaf2dc682f757e7a72106d9d5ad",
+    "ReleaseSHA256": "1d0a9a833ad29e51ba9f522abba1fd8b7be6fcaf2dc682f757e7a72106d9d5ad",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/uc_case_for_day.m",
+    "SourceSHA256": "97ede8c429e061de21c8f02f0834d22bee7ebfc987ab389fd4c77477321cc66f",
+    "ReleaseSHA256": "97ede8c429e061de21c8f02f0834d22bee7ebfc987ab389fd4c77477321cc66f",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/uc_file_hash.m",
+    "SourceSHA256": "d3ea2aab4e37155eafde78a80c8cf14f9444ea79b3ddcad3a9f452d7ea01321f",
+    "ReleaseSHA256": "d3ea2aab4e37155eafde78a80c8cf14f9444ea79b3ddcad3a9f452d7ea01321f",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/uc_options.m",
+    "SourceSHA256": "8944350843cb24659789949822fde988107fba04f0ae0ff27c8d85bc9f6e67d8",
+    "ReleaseSHA256": "8944350843cb24659789949822fde988107fba04f0ae0ff27c8d85bc9f6e67d8",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/uc_resume_labels.m",
+    "SourceSHA256": "ba4e606d13f45adfb5e4584a25145ac860773e904b7838245cf1b3b4e69d61b7",
+    "ReleaseSHA256": "ba4e606d13f45adfb5e4584a25145ac860773e904b7838245cf1b3b4e69d61b7",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/native_fixed_model.m",
+    "SourceSHA256": "8701788f4553854c86b9fe77a0dfa2b8aa7e365a7f9d450e19776412d95e039a",
+    "ReleaseSHA256": "8701788f4553854c86b9fe77a0dfa2b8aa7e365a7f9d450e19776412d95e039a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/solve_fixed_native.m",
+    "SourceSHA256": "a78d4f350948b26d109bff15bed4879597e2aad01c31ba13043c7af8d3e17803",
+    "ReleaseSHA256": "a78d4f350948b26d109bff15bed4879597e2aad01c31ba13043c7af8d3e17803",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/repair_v3.m",
+    "SourceSHA256": "7537e33675ed2d075a518ade97b2d320673322d7d1cabefe8755e4508e89dfd3",
+    "ReleaseSHA256": "7537e33675ed2d075a518ade97b2d320673322d7d1cabefe8755e4508e89dfd3",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/v3_best_move.m",
+    "SourceSHA256": "6455cbfaa6fdf702b38e84659816b35f52e7c35eed540016eca1f115c41a212c",
+    "ReleaseSHA256": "6455cbfaa6fdf702b38e84659816b35f52e7c35eed540016eca1f115c41a212c",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/v3_build_cut.m",
+    "SourceSHA256": "db5cee205109dcf1f02029f96503fff73d16b962549beff47b5472b7c8e725f9",
+    "ReleaseSHA256": "db5cee205109dcf1f02029f96503fff73d16b962549beff47b5472b7c8e725f9",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/v3_cut_state.m",
+    "SourceSHA256": "b6679ac573c4c9b26d65f402b70bd40af930a02c1e235b60856eca1ff760c1b3",
+    "ReleaseSHA256": "b6679ac573c4c9b26d65f402b70bd40af930a02c1e235b60856eca1ff760c1b3",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/v3_select_current.m",
+    "SourceSHA256": "4e75fa965e920e990208e9b919d1c89d4d2b15af7c668c2c9a1a95ac4e23a67f",
+    "ReleaseSHA256": "4e75fa965e920e990208e9b919d1c89d4d2b15af7c668c2c9a1a95ac4e23a67f",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "matlab/v3_trajectory_library.m",
+    "SourceSHA256": "f54dc6ae1b3cf425362922cdf0f35ba692fc5a15c900de8e9029146e3db87848",
+    "ReleaseSHA256": "f54dc6ae1b3cf425362922cdf0f35ba692fc5a15c900de8e9029146e3db87848",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/gen.csv",
+    "SourceSHA256": "7d97e1cf70aa9fd10d6089e5f60c294ca389b79f7f161879ab5c1660215437bd",
+    "ReleaseSHA256": "7d97e1cf70aa9fd10d6089e5f60c294ca389b79f7f161879ab5c1660215437bd",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/price.csv",
+    "SourceSHA256": "3041676b57501028eac86b4eb09261ce4cca1b8dd6a499be25da53c5de028a12",
+    "ReleaseSHA256": "3041676b57501028eac86b4eb09261ce4cca1b8dd6a499be25da53c5de028a12",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/state.csv",
+    "SourceSHA256": "d00bd30e1597e89792edff9afdef7ce241fcf55e2af98ebacf4a64cd6674d9a2",
+    "ReleaseSHA256": "d00bd30e1597e89792edff9afdef7ce241fcf55e2af98ebacf4a64cd6674d9a2",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/power.csv",
+    "SourceSHA256": "a2d372eaae45147163b114a63668ca69709541febaa46cc6e41d460c7a0ec901",
+    "ReleaseSHA256": "a2d372eaae45147163b114a63668ca69709541febaa46cc6e41d460c7a0ec901",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/total_load_24.csv",
+    "SourceSHA256": "09c4a9c2a4655c224a3678f3d9a216eeea467ba07bc0f416a4767642de0e943f",
+    "ReleaseSHA256": "09c4a9c2a4655c224a3678f3d9a216eeea467ba07bc0f416a4767642de0e943f",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/initial_conditions.csv",
+    "SourceSHA256": "21e562ca8d512361e5f5152ade47d320260271dd63d2fa13ea59651487a726c0",
+    "ReleaseSHA256": "21e562ca8d512361e5f5152ade47d320260271dd63d2fa13ea59651487a726c0",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/initial_conditions_by_day.csv",
+    "SourceSHA256": "3c402b7872fa41d419b55bc68d847f3e0f1628f313d2702ce0c96b482e6fcdf1",
+    "ReleaseSHA256": "3c402b7872fa41d419b55bc68d847f3e0f1628f313d2702ce0c96b482e6fcdf1",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/labels/label_solver_status.csv",
+    "SourceSHA256": "5b0926cf7f264f079a86b490d4047b912af0ff465b9acc8216965409fdc601bf",
+    "ReleaseSHA256": "5b0926cf7f264f079a86b490d4047b912af0ff465b9acc8216965409fdc601bf",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/bus.csv",
+    "SourceSHA256": "4473b66d92001c4d17090604c8057bd62deadcda5d2b80e0809e629e9d52d79b",
+    "ReleaseSHA256": "4473b66d92001c4d17090604c8057bd62deadcda5d2b80e0809e629e9d52d79b",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/branch.csv",
+    "SourceSHA256": "f38445d5ed2ac09ead0e8c29ba707c67248325d9902292810f34a894c8f742f2",
+    "ReleaseSHA256": "f38445d5ed2ac09ead0e8c29ba707c67248325d9902292810f34a894c8f742f2",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/gen.csv",
+    "SourceSHA256": "7d97e1cf70aa9fd10d6089e5f60c294ca389b79f7f161879ab5c1660215437bd",
+    "ReleaseSHA256": "7d97e1cf70aa9fd10d6089e5f60c294ca389b79f7f161879ab5c1660215437bd",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/price.csv",
+    "SourceSHA256": "3041676b57501028eac86b4eb09261ce4cca1b8dd6a499be25da53c5de028a12",
+    "ReleaseSHA256": "3041676b57501028eac86b4eb09261ce4cca1b8dd6a499be25da53c5de028a12",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/initial_conditions.csv",
+    "SourceSHA256": "8378e596059f35b9d03439e32daf08368c89042dadc5906e4cf3a84d53d2ec4b",
+    "ReleaseSHA256": "8378e596059f35b9d03439e32daf08368c89042dadc5906e4cf3a84d53d2ec4b",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/118/network/ptdf.csv.gz",
+    "SourceSHA256": "bbf001b8495fb184d6d540e9444542ce33610d9063e728ed7aa833cca504315e",
+    "ReleaseSHA256": "a5915aab5ac37bb29f8211eddc1a8f75e7908fddc1f097f7be4ba5bc6d6640d5",
+    "Change": "Lossless gzip"
+  },
+  {
+    "File": "results/training/118/ntk_feedback/training.csv",
+    "SourceSHA256": "31d2115ae9c5884f49a116994d9c70abae382e4a3de0cf9469f64fef2fb66565",
+    "ReleaseSHA256": "31d2115ae9c5884f49a116994d9c70abae382e4a3de0cf9469f64fef2fb66565",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/118/ntk_feedback/ntk_trace_weights.csv",
+    "SourceSHA256": "0bc78dedcbb243b0505d749044e5a039eabab939a25428c57b696745e243201f",
+    "ReleaseSHA256": "0bc78dedcbb243b0505d749044e5a039eabab939a25428c57b696745e243201f",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/118/fixed/training.csv",
+    "SourceSHA256": "3d8a3bd7ab03d5b28ba9b9214ea89f700e3c8873eef216aa24dd1132cc5045bd",
+    "ReleaseSHA256": "3d8a3bd7ab03d5b28ba9b9214ea89f700e3c8873eef216aa24dd1132cc5045bd",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/118/fixed/ntk_trace_weights.csv",
+    "SourceSHA256": "9375f741af35347df76918c8d9a5295c4b73e47e3a773630b3bcb17956ea8029",
+    "ReleaseSHA256": "9375f741af35347df76918c8d9a5295c4b73e47e3a773630b3bcb17956ea8029",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/gen.csv",
+    "SourceSHA256": "fca4434fff8ba1fd8657cad82f893691c408dac47312c5e1cf1c712b1534a849",
+    "ReleaseSHA256": "fca4434fff8ba1fd8657cad82f893691c408dac47312c5e1cf1c712b1534a849",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/price.csv",
+    "SourceSHA256": "544c1c0dab9a3e10a1c5903360d8cff4cf6a63b3be13e1b0c0691559b321730a",
+    "ReleaseSHA256": "544c1c0dab9a3e10a1c5903360d8cff4cf6a63b3be13e1b0c0691559b321730a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/state.csv",
+    "SourceSHA256": "e116460595d4f46a16b2c59766369a5c62e134589742f7b1cdd74d1f86cf3a60",
+    "ReleaseSHA256": "e116460595d4f46a16b2c59766369a5c62e134589742f7b1cdd74d1f86cf3a60",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/power.csv",
+    "SourceSHA256": "d74000d5b4bde5deaa67fe9b4f4e1926ef101d5d836d32c0d2ce3f1c088eb702",
+    "ReleaseSHA256": "d74000d5b4bde5deaa67fe9b4f4e1926ef101d5d836d32c0d2ce3f1c088eb702",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/total_load_24.csv",
+    "SourceSHA256": "a2057ec394b40bcdf92715f35d24712c3e17e37c50c21bf50ff0962aaf34acdb",
+    "ReleaseSHA256": "a2057ec394b40bcdf92715f35d24712c3e17e37c50c21bf50ff0962aaf34acdb",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/initial_conditions.csv",
+    "SourceSHA256": "0edf815e5c2f766b81d5976c30f386a294a1a3d59937890befb9e3df27251c86",
+    "ReleaseSHA256": "0edf815e5c2f766b81d5976c30f386a294a1a3d59937890befb9e3df27251c86",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/initial_conditions_by_day.csv",
+    "SourceSHA256": "1b642c7517a2dc791d3c878025eb5ef5e29d45e8a73ea173e1cb4eb352edfe1a",
+    "ReleaseSHA256": "1b642c7517a2dc791d3c878025eb5ef5e29d45e8a73ea173e1cb4eb352edfe1a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/labels/label_solver_status.csv",
+    "SourceSHA256": "93c33274fc6d2ce15f29440f092df23f7d5fcced9718f742eb05139b128f2951",
+    "ReleaseSHA256": "93c33274fc6d2ce15f29440f092df23f7d5fcced9718f742eb05139b128f2951",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/bus.csv",
+    "SourceSHA256": "24f471d1c0396bc41da7de20c1a6af09d954df345c4ea29585b0daa1901fb24a",
+    "ReleaseSHA256": "24f471d1c0396bc41da7de20c1a6af09d954df345c4ea29585b0daa1901fb24a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/branch.csv",
+    "SourceSHA256": "a26aa5aebb054b26b6d8af3c4dd715631492a16b9d186cdfd12f318d4a1805b6",
+    "ReleaseSHA256": "a26aa5aebb054b26b6d8af3c4dd715631492a16b9d186cdfd12f318d4a1805b6",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/gen.csv",
+    "SourceSHA256": "fca4434fff8ba1fd8657cad82f893691c408dac47312c5e1cf1c712b1534a849",
+    "ReleaseSHA256": "fca4434fff8ba1fd8657cad82f893691c408dac47312c5e1cf1c712b1534a849",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/price.csv",
+    "SourceSHA256": "544c1c0dab9a3e10a1c5903360d8cff4cf6a63b3be13e1b0c0691559b321730a",
+    "ReleaseSHA256": "544c1c0dab9a3e10a1c5903360d8cff4cf6a63b3be13e1b0c0691559b321730a",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/initial_conditions.csv",
+    "SourceSHA256": "e133ad094d264e8d667575d498ba6d0adcc927f855914241ba996a5e8e0810a8",
+    "ReleaseSHA256": "e133ad094d264e8d667575d498ba6d0adcc927f855914241ba996a5e8e0810a8",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "datasets/2383/network/ptdf.csv.gz",
+    "SourceSHA256": "55664b497e22f2afdd9fdd6f2378aa09b51870d63dd69269c4bfb7a78b09898d",
+    "ReleaseSHA256": "fee6a43bf93d4ae5a30d1bafcef89467d6d349357fb7389175142237e5239511",
+    "Change": "Lossless gzip"
+  },
+  {
+    "File": "results/training/2383/ntk_feedback/training.csv",
+    "SourceSHA256": "84158bf76238f7e8156523843e274af83d34d69c8a5249ad57af875d6fa794c5",
+    "ReleaseSHA256": "84158bf76238f7e8156523843e274af83d34d69c8a5249ad57af875d6fa794c5",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/2383/ntk_feedback/ntk_trace_weights.csv",
+    "SourceSHA256": "63890bafa3c42184e1eb4bb427a1cb3320dd28e995e0700be8f5a03c69af8f20",
+    "ReleaseSHA256": "63890bafa3c42184e1eb4bb427a1cb3320dd28e995e0700be8f5a03c69af8f20",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/2383/fixed/training.csv",
+    "SourceSHA256": "1a97c59a76028359a5a4a8d27ee4c5f1a8c81311c4f15735c89df443c410596e",
+    "ReleaseSHA256": "1a97c59a76028359a5a4a8d27ee4c5f1a8c81311c4f15735c89df443c410596e",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/training/2383/fixed/ntk_trace_weights.csv",
+    "SourceSHA256": "39a6242a0b474f2616a239d6baa1f37921073376c8a46c8874c5dd7618591fc6",
+    "ReleaseSHA256": "39a6242a0b474f2616a239d6baa1f37921073376c8a46c8874c5dd7618591fc6",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/reference_predictions/118/student_kd_pred_test.npy",
+    "SourceSHA256": "f47d0ddd92e52e53abd188be4a004353539163abcaeb2a1e8413794f5e54f4bf",
+    "ReleaseSHA256": "f47d0ddd92e52e53abd188be4a004353539163abcaeb2a1e8413794f5e54f4bf",
+    "Change": "Exact copy"
+  },
+  {
+    "File": "results/reference_predictions/2383/student_kd_pred_test.npy",
+    "SourceSHA256": "862ca0ae08657b98ecd4366e3f94c83b3a4e184afcfd99a8c375953a6c7a0317",
+    "ReleaseSHA256": "862ca0ae08657b98ecd4366e3f94c83b3a4e184afcfd99a8c375953a6c7a0317",
+    "Change": "Exact copy"
+  }
+]

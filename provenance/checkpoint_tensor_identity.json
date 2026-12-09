@@ -1,0 +1,54 @@
+[
+  {
+    "System": "118",
+    "Role": "student",
+    "Epoch": 41,
+    "OriginalCheckpointSHA256": "79ebe294a1805bcc6a92e606fc5471f669c4a9c418fdcd6ea24820e1bd2d620f",
+    "PortableCheckpointSHA256": "0da1754d913501610d1336456b0a39e886f215d182a3eada49bf3a531d34084c",
+    "TensorCount": 22,
+    "AllTensorsExactlyEqual": true
+  },
+  {
+    "System": "118",
+    "Role": "fixed",
+    "Epoch": 29,
+    "OriginalCheckpointSHA256": "8260eaf87a88565b08c9f0d227b78bac635e33224aad247adba25e92402b09ef",
+    "PortableCheckpointSHA256": "b45e6e5cf2f02fdf5e7cdc205566161715272eb8924808703164ab9ccb881580",
+    "TensorCount": 22,
+    "AllTensorsExactlyEqual": true
+  },
+  {
+    "System": "118",
+    "Role": "teacher",
+    "Epoch": 77,
+    "OriginalCheckpointSHA256": "54e02a583107b9d195cde8c2f6e42755610ff8a925cbd3b30ad0b2f40f35a1b7",
+    "PortableCheckpointSHA256": "1362baa2a0917e3520a0c70a9826d7d1b16f9ad91e2c26f5e32c5fe609313499",
+    "AllTensorsExactlyEqual": true
+  },
+  {
+    "System": "2383",
+    "Role": "student",
+    "Epoch": 53,
+    "OriginalCheckpointSHA256": "04e3ab4be4324f4ae40a7cec7db9376ef6daad12d9c00d19832f2a4818ea3721",
+    "PortableCheckpointSHA256": "2fbf222924ec451a0f583337caa35cbcb12864f26ffb819cdfde5e48db01d457",
+    "TensorCount": 22,
+    "AllTensorsExactlyEqual": true
+  },
+  {
+    "System": "2383",
+    "Role": "fixed",
+    "Epoch": 32,
+    "OriginalCheckpointSHA256": "99cd8394a81e849e92f096d8d55472aedfcfd936049cecff4f5be44c4e6d83e2",
+    "PortableCheckpointSHA256": "b984f29f1f42844eadc71d0525533897be0a7510cd5ca6272dd437191bd73f54",
+    "TensorCount": 22,
+    "AllTensorsExactlyEqual": true
+  },
+  {
+    "System": "2383",
+    "Role": "teacher",
+    "Epoch": 83,
+    "OriginalCheckpointSHA256": "3c95d2a48d9aff2091dbde1598132671c83b3321f7ad1e01bbfcad180e33763a",
+    "PortableCheckpointSHA256": "aefe590692dde0c44d7dfd1e97454ca48df07fd262d653a324a10a5dca8275ff",
+    "AllTensorsExactlyEqual": true
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.idea/
+.venv/
+runs/
+datasets/*/network/ptdf.csv
+*.log
+.env
+gurobi.lic
+*.token
+models/2383/teacher.pt
